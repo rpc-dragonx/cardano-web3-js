@@ -1,5 +1,6 @@
-# cardano-web3.js (ray3.js)
-Cardano JavaScript API with fetching network data via cardano-graphql
+# cardano-web3.js
+Cardano javascript API with fetching network data via cardano-graphql
+Demo App: https://ray-network.github.io/cardano-web3.js/
 
 ```
 🚀 SDK development is in progress and still in beta. Not recommended for use in production
@@ -23,31 +24,30 @@ Cardano JavaScript API with fetching network data via cardano-graphql
 
 # API Reference
 
-### ray3 methods
+### init method
 - [ ] init
+
+### crypto (cardano crypto entities)
+- [ ] crypto.setErrorsHandler
+- [ ] crypto.getMnemonic
+- [ ] crypto.getRootKey
+- [ ] crypto.getStakeKey
+- [ ] crypto.getAddresses
+- [ ] crypto.signTx
+- [ ] crypto.getFees
 - [ ] ...
 
-### ray3.crypto (cardano crypto entities)
-- [ ] ray3.crypto.setErrorsHandler
-- [ ] ray3.crypto.getMnemonic
-- [ ] ray3.crypto.getRootKey
-- [ ] ray3.crypto.getStakeKey
-- [ ] ray3.crypto.getAddresses
-- [ ] ray3.crypto.signTx
-- [ ] ray3.crypto.getFees
-- [ ] ...
-
-### ray3.network (gql queries wrappers)
-- [ ] ray3.network.setErrorsHandler
-- [ ] ray3.network.transmitQuery
-- [ ] ray3.network.getBalances
-- [ ] ray3.network.getUtxos
-- [ ] ray3.network.getUnsignedTx
-- [ ] ray3.network.sendTx
-- [ ] ray3.network.delegateTx
-- [ ] ray3.network.withdrawTx
+### network (gql queries wrappers)
+- [ ] network.setErrorsHandler
+- [ ] network.transmitQuery
+- [ ] network.getBalances
+- [ ] network.getUtxos
+- [ ] network.getUnsignedTx
+- [ ] network.sendTx
+- [ ] network.delegateTx
+- [ ] network.withdrawTx
 - [ ] ...
 
 
-### ray3.contract (smart contract interaction)
+### contract (smart contracts interaction)
 - [ ] ...
